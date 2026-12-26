@@ -1,0 +1,27 @@
+.transaction-history {
+  display: flex;
+  flex-direction: column;
+  color: gray;
+  text-align: center;
+}
+
+.transaction-history tr {
+  display: flex;
+}
+
+.transaction-history th,
+.transaction-history td {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid lightgray;
+}
+
+.transaction-history th {
+  background-color: green;
+  color: white;
+  text-transform: uppercase;
+}
+
+.transaction-history tbody tr:nth-child(even) {
+  background-color: #eeeeee;
+}
