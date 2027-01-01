@@ -1,4 +1,4 @@
-.friend-item {
+.item {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -21,7 +21,7 @@
   background-color: red;
 }
 
-.friend-avatar {
+.avatar {
   width: 100px;
   height: 100px;
 }

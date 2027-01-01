@@ -1,9 +1,9 @@
-import "./FriendList.css";
+import style from "./FriendList.module.css";
 import { FriendListItem } from "../FriendListItem/FriendListItem";
 
 export const FriendList = ({ friends }) => {
   return (
-    <ul className="friend-list">
+    <ul className={style.list}>
       {friends.map((friend) => (
         <FriendListItem key={friend.id} {...friend} />
       ))}
